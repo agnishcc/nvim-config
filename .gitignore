@@ -1,0 +1,5 @@
+# Don't commit installed plugins
+/plugged/
+
+# Keep lazy-lock.json (pins plugin versions for reproducibility)
+# !lazy-lock.json
